@@ -1,4 +1,5 @@
 using UnityEngine;
+
 namespace Chapter.Singleton
 {
     public class Singleton<T> : MonoBehaviour where T : Component
@@ -18,7 +19,6 @@ namespace Chapter.Singleton
                         _instance = obj.AddComponent<T>();
                     }
                 }
-
                 return _instance;
             }
         }
@@ -33,6 +33,8 @@ namespace Chapter.Singleton
             {
                 Destroy(gameObject);
             }
+
         }
     }
+
 }
